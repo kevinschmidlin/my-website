@@ -61,3 +61,12 @@ img {
 #toggle-music:active {
     border: 2px inset #a0a0a0;
 }
+
+@media (max-width: 600px) {
+    #toggle-music {
+        top: 10px;
+        right: 10px;
+        padding: 2px 6px;
+        font-size: 12px;
+    }
+}
